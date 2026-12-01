@@ -1,8 +1,8 @@
 # Privacy policy
 
-Draft of 28 November 2026.
+Draft of 30 November 2026.
 
-This policy covers heartbank.org, the front page of HeartBank® Treasury; the app itself is at thank.heartbank.org, under its own policy. It is run by the organization that will be named in the final version. **Contact:** miss.aquarius@heartbank.ceo
+This policy covers heartbank.org, the front page of HeartBank® Treasury; the app itself is at thank.heartbank.org, under its own policy. It is run by Nhia Kou LLC. **Contact:** miss.aquarius@heartbank.ceo
 
 HeartBank® is a planetary data bank of gratitude. It is not a chartered bank or financial institution; it does not provide banking services, hold deposits, or extend credit. This page takes no payments. In the app, money moves by KHQR straight between people's own bank accounts, and HeartBank never holds it.
 
