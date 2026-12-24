@@ -1,2 +1,4 @@
 # favicon.svg is vector geometry: the vendored B-Emblem path, recolored in code. It carries no photographic or synthetic media, and stamp.py cannot write SVG (M-0013).
 static/assets/favicon.svg
+# src/art/*.svg are drawings written as code: art/kitchen.py generates them and the build puts them inside the pages' own HTML. None is ever served as a file.
+src/art/*.svg

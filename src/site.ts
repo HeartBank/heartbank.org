@@ -76,3 +76,19 @@ document.getElementById("share")?.addEventListener("click", async () => {
         window.prompt("", url);
     }
 });
+
+// ---- the drawing: it moves by itself, rests when it is out of sight, and one button stops it. ----
+const hero = document.querySelector<HTMLElement>(".hero");
+const still = document.querySelector<HTMLButtonElement>("[data-scene]");
+if (hero && still) {
+    let paused = false;
+    let away = false;
+    const show = () => hero.classList.toggle("still", paused || away);
+    still.addEventListener("click", () => {
+        paused = !paused;
+        still.textContent = (paused ? still.dataset.lPlay : still.dataset.lPause) ?? "";
+        show();
+    });
+    if ("IntersectionObserver" in window)
+        new IntersectionObserver(([e]) => { away = !e.isIntersecting; show(); }).observe(hero);
+}

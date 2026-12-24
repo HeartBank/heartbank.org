@@ -24,24 +24,24 @@
        ≥ 1024 px, a Khmer title one step below; the lede 16 → 20. */
     --fs-12: 12px; --fs-14: 14px; --fs-16: 16px; --fs-20: 20px; --fs-28: 28px; --fs-40: 40px;
     --fs-title: var(--fs-28); --fs-title-km: var(--fs-20); --fs-lede: var(--fs-16);
-    /* the domain gold as TEXT, a shade darker: #9a6f0b was 4.38 : 1 on the page and 3.71 on surface-2; #87610a is ≥ 4.62 on every light
+    /* the domain gold as TEXT, a shade darker: #9a6f0b was 4.38 : 1 on the page and 3.71 on surface-2; #7a5707 is ≥ 4.9 on every light
        surface. The domain gold itself stays on buttons, the emblem and borders. */
-    --accent-text: #87610a;
-    --bg: #fcfbfe; --surface: #f4f1fb; --surface-2: #ebe7f5; --line: rgba(20,16,30,0.12); --line-strong: rgba(20,16,30,0.28);
-    --ink: #16141c; --ink-dim: #5b5766; --beat-duration: 1.5s; --beat-delay: 0s; --accent: #9a6f0b; --accent-ink: #ffffff; --wash: rgba(154,111,11,.10); --edge: rgba(154,111,11,.28);
+    --accent-text: #7a5707;
+    --bg: #fffaf0; --surface: #fff3dc; --surface-2: #fde8c4; --line: rgba(70,40,20,0.12); --line-strong: rgba(70,40,20,0.34);
+    --ink: #2a1a18; --ink-dim: #65504a; --beat-duration: 1.5s; --beat-delay: 0s; --accent: #9a6f0b; --accent-ink: #ffffff; --wash: rgba(154,111,11,.10); --edge: rgba(154,111,11,.28);
     --font-display: "Newsreader", Georgia, serif; --font-text: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
     --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace; --font-khmer: "Noto Sans Khmer", sans-serif;
     --r-card: 1.25rem; --r-control: 1rem; --r-pill: 999px;
 }
 @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-        --bg: #0a0a0f; --surface: #17171d; --surface-2: #1f1f27; --line: rgba(255,255,255,0.08); --line-strong: rgba(255,255,255,0.18);
-        --ink: #f5f5f7; --ink-dim: #9b9ba5; --accent: #f0b429; --accent-text: #f0b429; --accent-ink: #16141c; --wash: rgba(240,180,41,.10); --edge: rgba(240,180,41,.32);
+        --bg: #150e15; --surface: #241923; --surface-2: #33242f; --line: rgba(255,226,190,0.10); --line-strong: rgba(255,226,190,0.30);
+        --ink: #fbf1e4; --ink-dim: #c3aeac; --accent: #f0b429; --accent-text: #f0b429; --accent-ink: #2a1a18; --wash: rgba(240,180,41,.10); --edge: rgba(240,180,41,.32);
     }
 }
 :root[data-theme="dark"] {
-    --bg: #0a0a0f; --surface: #17171d; --surface-2: #1f1f27; --line: rgba(255,255,255,0.08); --line-strong: rgba(255,255,255,0.18);
-    --ink: #f5f5f7; --ink-dim: #9b9ba5; --accent: #f0b429; --accent-text: #f0b429; --accent-ink: #16141c; --wash: rgba(240,180,41,.10); --edge: rgba(240,180,41,.32);
+    --bg: #150e15; --surface: #241923; --surface-2: #33242f; --line: rgba(255,226,190,0.10); --line-strong: rgba(255,226,190,0.30);
+    --ink: #fbf1e4; --ink-dim: #c3aeac; --accent: #f0b429; --accent-text: #f0b429; --accent-ink: #2a1a18; --wash: rgba(240,180,41,.10); --edge: rgba(240,180,41,.32);
 }
 
 @theme inline {
