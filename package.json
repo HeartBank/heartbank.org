@@ -9,7 +9,7 @@
     "scripts": {
         "dev": "vite",
         "start": "vite",
-        "prebuild": "node scripts/check-brand.mjs && node --check static/sw.js && node scripts/check-clauses.mjs --dir legal && node scripts/legal-pages.mjs --host heartbank.org --pages static --script /analytics.js --check",
+        "prebuild": "node scripts/check-brand.mjs && node --check static/sw.js && node scripts/check-clauses.mjs --dir legal && node scripts/legal-pages.mjs --host heartbank.org --accent 7a5707,f0b429 --icon /assets/favicon.svg --font /fonts/newsreader-latin-600.woff2 --pages static --script /analytics.js --check",
         "build": "vite build",
         "preview": "vite preview",
         "check:brand": "node scripts/check-brand.mjs",
